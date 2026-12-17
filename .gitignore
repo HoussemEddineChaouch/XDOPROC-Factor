@@ -1,0 +1,8 @@
+# Old, unprotected files kept out of the public repository
+docs/presentation/XDOPROC-Factor-Defense-Presentation-FR.pdf
+docs/images/diagrams/deployment-diagram.png
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
